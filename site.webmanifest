@@ -1,14 +1,15 @@
 {
-  "name": "matt0k — développeur",
+  "name": "matt0k",
   "short_name": "matt0k",
-  "description": "Portfolio de matt0k, développeur full-stack suisse. RebornMC, TokRouter, PinStudio.",
+  "description": "Site perso de Mathys (matt0k), Valais.",
   "lang": "fr",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#1a1a26",
-  "theme_color": "#1a1a26",
+  "background_color": "#eef3f6",
+  "theme_color": "#163a78",
   "icons": [
-    { "src": "/pp.png", "sizes": "256x256", "type": "image/png", "purpose": "any" }
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
   ]
 }

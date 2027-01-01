@@ -1,144 +1,189 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-
-  <title>matt0k — Développeur full-stack suisse | RebornMC, TokRouter, PinStudio</title>
-  <meta name="description" content="matt0k, développeur full-stack suisse de 17 ans. Je construis des systèmes, des serveurs et des jeux : RebornMC (serveur Minecraft 1.21.8), TokRouter (passerelle IA) et PinStudio (studio de jeux). Java, Kotlin, TypeScript, React, Node.js." />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>matt0k · Mathys, Valais</title>
+  <meta name="description" content="Salut, moi c’est Mathys. Je code depuis que j’ai 11 ans." />
   <meta name="author" content="matt0k" />
-  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
-  <meta name="theme-color" content="#1a1a26" />
-  <meta name="color-scheme" content="dark" />
-
-  <!-- Open Graph -->
-  <meta property="og:type" content="profile" />
+  <meta name="theme-color" content="#163a78" />
+  <link rel="canonical" href="https://mattok.ch/" />
+  <link rel="alternate" hreflang="fr" href="https://mattok.ch/" />
+  <link rel="alternate" hreflang="en" href="https://mattok.ch/en/" />
+  <link rel="alternate" hreflang="x-default" href="https://mattok.ch/" />
+  <meta property="og:type" content="website" />
   <meta property="og:site_name" content="matt0k" />
-  <meta property="og:title" content="matt0k — Développeur full-stack suisse" />
-  <meta property="og:description" content="Dev suisse de 17 ans. Je construis des systèmes, des serveurs et des jeux : RebornMC, TokRouter, PinStudio." />
-  <meta property="og:image" content="og.png" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="matt0k — développeur full-stack suisse" />
-  <meta property="og:locale" content="fr_FR" />
-  <meta property="profile:username" content="matt0k" />
-
-  <!-- Twitter -->
+  <meta property="og:title" content="matt0k · Mathys, Valais" />
+  <meta property="og:description" content="Salut, moi c’est Mathys. Je code depuis que j’ai 11 ans." />
+  <meta property="og:url" content="https://mattok.ch/" />
+  <meta property="og:image" content="https://mattok.ch/og.png" />
+  <meta property="og:locale" content="fr_CH" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="matt0k — Développeur full-stack suisse" />
-  <meta name="twitter:description" content="Dev suisse de 17 ans. RebornMC, TokRouter, PinStudio." />
-  <meta name="twitter:image" content="og.png" />
-
-  <link rel="icon" href="pp.png" />
-  <link rel="apple-touch-icon" href="pp.png" />
+  <meta name="twitter:title" content="matt0k · Mathys, Valais" />
+  <meta name="twitter:description" content="Salut, moi c’est Mathys. Je code depuis que j’ai 11 ans." />
+  <meta name="twitter:image" content="https://mattok.ch/og.png" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <link rel="manifest" href="site.webmanifest" />
-
-  <!-- Structured data (SEO + GEO / moteurs génératifs) -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "matt0k",
-    "alternateName": "Mathys",
-    "image": "pp.png",
-    "jobTitle": "Développeur full-stack",
-    "description": "Développeur full-stack suisse de 17 ans. Code depuis ses 12 ans, débuts sur des plugins Minecraft. Fondateur de PinStudio, à la tête de RebornMC et créateur de TokRouter.",
-    "nationality": "Suisse",
-    "knowsAbout": ["Java", "Kotlin", "TypeScript", "JavaScript", "Python", "PHP", "React", "Next.js", "Node.js", "Plugins Minecraft", "Intelligence artificielle", "APIs", "Développement de jeux vidéo", "Godot", "DevOps"],
-    "sameAs": [
-      "https://github.com/LeVraiMattokDev",
-      "https://www.instagram.com/mathys.ce"
-    ],
-    "worksFor": {
-      "@type": "Organization",
-      "name": "PinStudio",
-      "url": "https://pinstudio.mattok.ch/"
-    },
-    "subjectOf": [
-      { "@type": "CreativeWork", "name": "RebornMC", "url": "https://rebornmc.fr/", "description": "Serveur Minecraft survie en 1.21.8." },
-      { "@type": "SoftwareApplication", "name": "TokRouter", "applicationCategory": "DeveloperApplication", "url": "https://tokrouter.mattok.ch/", "description": "Passerelle unifiant des dizaines de modèles d'IA derrière une seule API." },
-      { "@type": "Organization", "name": "PinStudio", "url": "https://pinstudio.mattok.ch/", "description": "Studio de développement de jeux vidéo de matt0k." }
-    ]
-  }
-  </script>
-
-  <link rel="preload" href="fonts/jetbrainsmono-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="fonts/familjen-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="styles.css" />
-
-  <script>
-    try { var t = localStorage.getItem('theme'); if (t) document.documentElement.setAttribute('data-theme', t); } catch (e) {}
-  </script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Mathys", "alternateName": "matt0k", "url": "https://mattok.ch/", "email": "contact@mattok.ch", "image": "https://mattok.ch/images/portrait.jpg", "homeLocation": {"@type": "Place", "name": "Valais, Switzerland"}, "knowsLanguage": ["fr", "en", "de", "pt"], "sameAs": ["https://github.com/LeVraiMattokDev", "https://x.com/matt0k_"]}</script>
 </head>
 <body>
-  <a href="#top" class="skip-link">Aller au contenu</a>
-
-  <header class="topbar">
-    <a href="#top" class="topbar__name" aria-label="matt0k, accueil">
-      <img class="pp pp--sm" src="pp.png" alt="" width="26" height="26" /><span class="pixel">matt0k</span>
-    </a>
-    <div class="topbar__right">
-      <nav class="topbar__nav" aria-label="Navigation principale">
-        <a href="#work">projets</a>
-        <a href="#stack">stack</a>
-        <a href="#contact">contact</a>
-      </nav>
-      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Changer de thème">☾</button>
+  <a class="skip" href="#main">Aller au contenu</a>
+  <header class="bar">
+    <div class="bar__inner">
+      <a class="brand" href="./"><span>matt0k</span></a>
+      <div class="bar__tools">
+        <a class="mail" href="mailto:contact@mattok.ch">contact@mattok.ch</a>
+        <span class="when"><span class="dot" aria-hidden="true"></span><span data-clock data-label="Chez moi il est {time}">disponible</span></span>
+        <nav class="langs" aria-label="Language">
+          <a href="./" aria-current="page" hreflang="fr">fr</a>
+          <a href="en/" hreflang="en">en</a>
+        </nav>
+      </div>
     </div>
   </header>
+  <main id="main" class="wrap">
+    <section class="hero">
+      <p class="place">17 ans, Valais</p>
+      <h1>matt<span class="zero">0</span>k</h1>
+      <p class="hello">Salut, moi c’est Mathys. Je code depuis que j’ai 11 ans.</p>
+      <p class="aside">Mon mail est en haut si tu veux m’écrire.</p>
+    </section>
 
-  <main id="top" class="wrap">
+    <section class="section" id="projets" aria-labelledby="projects-title">
+      <h2 id="projects-title">Projets</h2>
+      <div class="projects">
+      <a class="project" href="projets/yume/">
+        <span class="project__name">Yume</span>
+        <span class="project__year">2026</span>
+        <p class="project__desc">Une app de bureau pour piloter tes agents de code, au même endroit.</p>
+      </a>
+      <a class="project" href="projets/room/">
+        <span class="project__name">Room</span>
+        <span class="project__year">2026</span>
+        <p class="project__desc">Une chambre en pixel art, à la place d’un Linktree.</p>
+      </a>
+      <a class="project" href="projets/github-wrapped/">
+        <span class="project__name">GitHub Wrapped</span>
+        <span class="project__year">2026</span>
+        <p class="project__desc">Ton année GitHub en slides, calculée sur ta machine.</p>
+      </a>
+      <a class="project" href="projets/astramc/">
+        <span class="project__name">AstraMC</span>
+        <span class="project__year">2026</span>
+        <p class="project__desc">Un monde voxel dans le navigateur : explorer, construire, survivre.</p>
+      </a>
+      <a class="project" href="projets/molette-ytmusic/">
+        <span class="project__name">Molette YouTube Music</span>
+        <span class="project__year">2026</span>
+        <p class="project__desc">La molette de volume règle YouTube Music, pas le volume de Windows.</p>
+      </a>
+      <a class="project is-stopped" href="projets/kozmo/">
+        <span class="project__name">Kozmo<span class="flag">arrêté</span></span>
+        <span class="project__year">2026</span>
+        <p class="project__desc">Une app de bureau, une petite équipe de bots, chacun dans son propre ordinateur. C’est fini.</p>
+      </a>
+      </div>
+      <h2 class="also-title">Aussi</h2>
+      <ul class="also">
+      <li><a href="https://github.com/LeVraiMattokDev/opendeck-claude-usage">Plugin OpenDeck pour voir l’usage de Claude Code</a></li>
+      <li><a href="https://github.com/LeVraiMattokDev/opendeck-codex-usage">Plugin OpenDeck pour voir l’usage de Codex</a></li>
+      <li><a href="https://github.com/LeVraiMattokDev/mirt-app">Mirt, un espace de travail plus ancien pour les agents de code</a></li>
+      </ul>
+    </section>
 
-    <!-- INTRO -->
-    <section class="intro" aria-label="Introduction">
-      <canvas class="stars" id="stars" aria-hidden="true"></canvas>
-      <div class="intro__inner">
-        <div class="crest reveal">
-          <img class="pp pp--lg" src="pp.png" alt="Avatar de matt0k : un personnage chibi à la couronne" width="88" height="88" fetchpriority="high" />
-          <h1 class="crest__name pixel">matt0k<span class="caret" aria-hidden="true"></span></h1>
+    <section class="section" id="a-propos" aria-labelledby="about-title">
+      <h2 id="about-title">À propos</h2>
+      <div class="about">
+        <img class="portrait" src="images/portrait.jpg" alt="Photo de Mathys" width="168" height="224" />
+        <div>
+        <p>En ligne mon pseudo c’est matt0k, avec un zéro. J’habite en Valais, en Suisse.</p>
+        <p>J’ai appris à coder tout seul, j’ai commencé à 11 ans. En ce moment je passe surtout du temps sur Yume, une app pour piloter des agents de code.</p>
+          <dl class="facts">
+          <dt>Lieu</dt><dd>Valais, Suisse</dd>
+          <dt>Langues</dt><dd>Français, anglais, allemand, portugais</dd>
+          <dt>Je code depuis</dt><dd>Mes 11 ans</dd>
+          <dt>Âge</dt><dd>17 ans</dd>
+          </dl>
         </div>
-        <p class="eyebrow reveal">
-          <span class="pin" aria-hidden="true"></span> 17 ans · Suisse · dev
-        </p>
-        <p class="lead reveal">
-          Je construis des <em>systèmes</em>, des serveurs et des <em>jeux</em>.
-        </p>
-        <p class="intro__links reveal">
-          <a href="https://github.com/LeVraiMattokDev" target="_blank" rel="noopener me">GitHub</a>
-          <a href="mailto:cerdeiramathys@gmail.com">Email</a>
-          <a href="https://www.instagram.com/mathys.ce" target="_blank" rel="noopener me">Instagram</a>
-        </p>
       </div>
     </section>
 
-    <!-- WORK -->
-    <section class="block" id="work" aria-labelledby="work-title">
-      <h2 class="block__label reveal" id="work-title"><span>01</span> projets</h2>
-      <ul class="work" id="work-list"></ul>
+    <section class="section" id="stack" aria-labelledby="stack-title">
+      <h2 id="stack-title">Stack</h2>
+      <dl class="skills">
+        <div class="skill">
+          <dt>Langages</dt>
+          <dd>JavaScript, TypeScript, Java, C, HTML, CSS</dd>
+        </div>
+        <div class="skill">
+          <dt>Outils de bureau</dt>
+          <dd>Node.js, Electron, Tauri</dd>
+        </div>
+        <div class="skill">
+          <dt>Système et réseau</dt>
+          <dd>Linux, Docker, TCP/IP, Git</dd>
+        </div>
+        <div class="skill">
+          <dt>Agents</dt>
+          <dd>Claude Code, Codex, OpenCode, Gemini CLI</dd>
+        </div>
+      </dl>
     </section>
 
-    <!-- STACK -->
-    <section class="block" id="stack" aria-labelledby="stack-title">
-      <h2 class="block__label reveal" id="stack-title"><span>02</span> stack</h2>
-      <dl class="stack" id="stack-list"></dl>
+    <section class="section" id="parcours" aria-labelledby="journey-title">
+      <h2 id="journey-title">Parcours</h2>
+      <ol class="journey">
+        <li class="step">
+          <time>2026</time>
+          <div>
+            <h3>Yume</h3>
+            <p class="role">App de bureau, open source</p>
+            <p>Une fenêtre pour Claude Code, Codex, Gemini CLI et les autres agents, sur l’ordi ou sur un serveur.</p>
+          </div>
+        </li>
+        <li class="step">
+          <time>Depuis</time>
+          <div>
+            <h3>Web, C et réseau</h3>
+            <p class="role">Autodidacte · HTML, CSS, JS, C, réseau</p>
+            <p>J’ai d’abord appris HTML, CSS et JavaScript. Après je me suis mis au C, puis au réseau.</p>
+          </div>
+        </li>
+        <li class="step">
+          <time>À 11 ans</time>
+          <div>
+            <h3>Un plugin Minecraft</h3>
+            <p class="role">Minecraft · Bukkit · Java</p>
+            <p>J’ai commencé par un petit plugin Java (Bukkit) pour Minecraft.</p>
+          </div>
+        </li>
+      </ol>
     </section>
 
-    <!-- CONTACT -->
-    <section class="block block--contact" id="contact" aria-labelledby="contact-title">
-      <h2 class="block__label reveal" id="contact-title"><span>03</span> contact</h2>
-      <p class="contact__line reveal"><em>Écris-moi.</em></p>
-      <ul class="contact__list reveal" id="contact-list"></ul>
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <p class="contact__lead">Mon mail est en haut si tu veux m’écrire.</p>
+      <div class="contact__row">
+        <a class="contact__mail" href="mailto:contact@mattok.ch">contact@mattok.ch</a>
+        <button class="copy" type="button" data-copy="contact@mattok.ch" data-copied="copié">copier</button>
+      </div>
+      <ul class="socials">
+        <li><a href="https://github.com/LeVraiMattokDev">GitHub</a></li>
+        <li><a href="https://x.com/matt0k_">X</a></li>
+      </ul>
     </section>
 
   </main>
-
-  <footer class="foot wrap">
-    <span class="pixel foot__logo">matt0k</span>
-    <span>© <span id="year"></span></span>
+  <footer class="foot">
+    <div class="wrap">
+      <span>matt0k</span>
+      <span>© <span data-year>2027</span></span>
+    </div>
   </footer>
-
-  <!-- Analytics GoatCounter (sans cookies, respectueux de la vie privée) -->
-  <script data-goatcounter="https://mattok.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-
   <script src="script.js"></script>
 </body>
 </html>
