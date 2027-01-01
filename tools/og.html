@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <style>
+    @font-face {
+      font-family: 'Fraunces';
+      src: url('../fonts/fraunces-latin.woff2') format('woff2');
+      font-weight: 400 800;
+    }
+    @font-face {
+      font-family: 'Familjen Grotesk';
+      src: url('../fonts/familjen-latin.woff2') format('woff2');
+      font-weight: 400 700;
+    }
+    html, body { margin: 0; width: 1200px; height: 630px; }
+    body {
+      background: #eef3f6;
+      color: #122033;
+      font-family: 'Familjen Grotesk', sans-serif;
+      position: relative;
+      overflow: hidden;
+    }
+    .bar {
+      height: 84px;
+      background: #163a78;
+      color: #f6edd8;
+      display: flex;
+      align-items: center;
+      padding: 0 64px;
+      font-family: 'Fraunces', serif;
+      font-size: 28px;
+      font-variant-numeric: slashed-zero;
+      font-feature-settings: "zero" 1;
+    }
+    .moon {
+      width: 22px;
+      height: 22px;
+      margin-right: 12px;
+    }
+    main { padding: 72px 64px 0; }
+    h1 {
+      margin: 0;
+      font-family: 'Fraunces', serif;
+      font-weight: 560;
+      font-size: 148px;
+      line-height: 0.86;
+      letter-spacing: -0.045em;
+      font-variant-numeric: slashed-zero;
+      font-feature-settings: "zero" 1;
+    }
+    .zero { color: #163a78; position: relative; display: inline-block; }
+    .zero::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      top: 30%;
+      width: 7px;
+      height: 62px;
+      background: #163a78;
+      transform: translateX(-50%) rotate(22deg);
+      border-radius: 2px;
+    }
+    p {
+      margin: 28px 0 0;
+      max-width: 22ch;
+      font-family: 'Fraunces', serif;
+      font-size: 34px;
+      line-height: 1.25;
+    }
+    .meta {
+      position: absolute;
+      left: 64px;
+      bottom: 48px;
+      color: #3e5164;
+      font-size: 22px;
+    }
+  </style>
+</head>
+<body>
+  <div class="bar">matt0k</div>
+  <main>
+    <h1>matt<span class="zero">0</span>k</h1>
+    <p>Salut, moi c’est Mathys. Je code depuis que j’ai 11 ans.</p>
+  </main>
+  <div class="meta">17 ans, Valais · contact@mattok.ch</div>
+</body>
+</html>

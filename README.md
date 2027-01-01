@@ -1,56 +1,43 @@
-# matt0k · portfolio
+# matt0k
 
-Portfolio personnel de **matt0k** — développeur suisse de 17 ans, créateur de RebornMC, TokRouter et PinStudio.
+Site perso de **Mathys** (matt0k), en français et en anglais. Direction claire : fond papier froid, barre cobalt, nom en grand.
 
-Site statique, sans build. Direction **monospace × pastel** (façon Catppuccin) : tout en *JetBrains Mono*, palette pastel douce, touches terminal (`/nav`, `// sections`, `> projets`, `~ stack`), avatar pixel-art et thème clair/sombre.
+Le site est statique. Une fois généré, on peut servir le dossier tel quel.
 
-## 🚀 Aperçu
-
-- **`index.html`** — structure, meta SEO/GEO, données structurées JSON-LD
-- **`styles.css`** — thème (mocha/latte), typographie, mise en page, responsive
-- **`script.js`** — contenu (projets, stack, contact), thème, copie e-mail, nav active, étoiles
-- **`fonts/`** — polices auto-hébergées (JetBrains Mono + Press Start 2P, sous-ensemble latin)
-- **`pp.png`** — avatar · **`og.png`** — image de partage 1200×630
-- **`robots.txt` · `sitemap.xml` · `llms.txt` · `site.webmanifest`** — SEO / GEO
-
-Aucune dépendance : ouvre `index.html`, ou sers le dossier :
+## Lancer
 
 ```bash
-python3 -m http.server 8080   # puis http://localhost:8080
+python3 tools/build.py
+python3 -m http.server 8080
 ```
 
-## ✏️ Personnaliser
+Puis ouvrir http://localhost:8080
 
-- **Projets / Stack / Contact** → tableaux `WORK`, `STACK`, `CONTACT` en haut de `script.js`
-- **Textes d'intro** → directement dans `index.html`
-- **Couleurs** → variables CSS dans `:root` (thème sombre) et `:root[data-theme="light"]` (thème clair) de `styles.css`
+## Où modifier quoi
 
-## 📈 Analytics (sans cookies)
+| Quoi | Où |
+| --- | --- |
+| Textes, projets, stack, parcours, contact | `content/site.json` |
+| Mise en page et couleurs | `styles.css` |
+| Horloge et copie du mail | `script.js` |
+| Image de partage | `tools/og.html`, puis la capture 1200×630 |
 
-[GoatCounter](https://www.goatcounter.com) est actif (`mattok.goatcounter.com`), sans cookies ni données personnelles. Le script est en bas de `index.html` ; les stats sont sur https://mattok.goatcounter.com.
+Après une modification de `content/site.json` :
 
-## 🌐 Héberger
-
-Site 100 % statique, sans build ni dépendance : sers simplement le dossier
-avec n'importe quel serveur web (auto-hébergé : Nginx, Caddy, Apache… ou tout
-hébergeur statique). Toutes les URLs internes sont **relatives**, donc le site
-fonctionne quel que soit le domaine, sans reconfiguration.
-
-Exemple Nginx :
-
-```nginx
-server {
-  listen 80;
-  server_name _;
-  root /var/www/mattok_website;
-  index index.html;
-}
+```bash
+python3 tools/build.py
 ```
 
-> Les balises `og:image` / `twitter:image` sont relatives (portable). Pour un
-> aperçu de partage optimal sur un domaine fixe, tu peux les repasser en URL
-> absolue (`https://ton-domaine/og.png`).
+Les pages générées (`index.html`, `en/`, `projets/`, `404.html`, `sitemap.xml`, `llms.txt`) sont versionnées, pour que l’hébergement n’ait pas besoin de Python.
 
-## Sections
+## Pages
 
-Projets · Stack · Contact
+- `/` et `/en/`
+- `/projets/<nom>/` et `/en/projects/<nom>/`
+- `/projets/kozmo/` reste en ligne, marqué comme arrêté
+
+## Héberger
+
+Servir la racine du dépôt. Les liens internes sont relatifs, donc le site marche aussi dans un sous-dossier. Les balises canoniques et l’image de partage pointent vers `https://mattok.ch`.
+
+Pour les pages inconnues, renvoyer `404.html`. Exemple Nginx : `error_page 404 /404.html;`

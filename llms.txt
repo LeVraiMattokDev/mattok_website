@@ -1,26 +1,22 @@
 # matt0k
 
-> matt0k (Mathys) est un développeur full-stack suisse de 17 ans. Il construit des systèmes, des serveurs et des jeux. Il code depuis ses 12 ans, avec des débuts sur des plugins Minecraft.
+> Mathys (matt0k) est un développeur suisse de 17 ans, en Valais. Il code depuis ses 11 ans.
 
 ## Profil
-- Nom / pseudo : matt0k
-- Rôle : développeur full-stack
-- Pays : Suisse
-- Âge : 17 ans (code depuis ses 12 ans)
+- Nom : Mathys
+- Pseudo : matt0k
+- Lieu : Valais, Suisse
+- Langues : français, anglais, allemand, portugais
 
 ## Projets
-- [RebornMC](https://rebornmc.fr/) — Serveur Minecraft survie en 1.21.8, avec systèmes, mécaniques et plugins maison.
-- [TokRouter](https://tokrouter.mattok.ch/) — Application et API qui unifient des dizaines de modèles d'intelligence artificielle derrière une seule API et un seul abonnement.
-- [PinStudio](https://pinstudio.mattok.ch/) — Studio de matt0k : maison-mère de ses projets et développement de jeux vidéo.
-
-## Stack technique
-- Langages : Java, Kotlin, TypeScript, JavaScript, Python, PHP
-- Front : React, Next.js, Vue.js, TailwindCSS, Three.js
-- Back / Data : Node.js, Laravel, PostgreSQL, MySQL, MariaDB, Redis, SQLite
-- Infra : Docker, Nginx, Cloudflare, Supabase, Firebase
-- Outils : Git, Godot, Gradle, GitHub
+- [Yume](https://mattok.ch/projets/yume/) — Une app de bureau pour piloter tes agents de code, au même endroit.
+- [Room](https://mattok.ch/projets/room/) — Une chambre en pixel art, à la place d’un Linktree.
+- [GitHub Wrapped](https://mattok.ch/projets/github-wrapped/) — Ton année GitHub en slides, calculée sur ta machine.
+- [AstraMC](https://mattok.ch/projets/astramc/) — Un monde voxel dans le navigateur : explorer, construire, survivre.
+- [Molette YouTube Music](https://mattok.ch/projets/molette-ytmusic/) — La molette de volume règle YouTube Music, pas le volume de Windows.
+- [Kozmo](https://mattok.ch/projets/kozmo/) (arrêté) — Une app de bureau, une petite équipe de bots, chacun dans son propre ordinateur. C’est fini.
 
 ## Contact
-- Email : cerdeiramathys@gmail.com
+- Email : contact@mattok.ch
 - GitHub : https://github.com/LeVraiMattokDev
-- Instagram : https://www.instagram.com/mathys.ce
+- X : https://x.com/matt0k_

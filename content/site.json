@@ -1,0 +1,319 @@
+{
+  "origin": "https://mattok.ch",
+  "name": "matt0k",
+  "email": "contact@mattok.ch",
+  "portrait": "images/portrait.jpg",
+  "ui": {
+    "fr": {
+      "skip": "Aller au contenu",
+      "home": "Accueil",
+      "projects": "Projets",
+      "about": "À propos",
+      "journey": "Parcours",
+      "stack": "Stack",
+      "contact": "Contact",
+      "also": "Aussi",
+      "clock": "Chez moi il est {time}",
+      "available": "disponible",
+      "copy": "copier",
+      "copied": "copié",
+      "back": "Retour",
+      "role": "Rôle",
+      "year": "Année",
+      "stackLabel": "Stack",
+      "links": "Liens",
+      "stopped": "arrêté",
+      "missingTitle": "Page introuvable",
+      "missingText": "Cette page n’existe pas, ou plus.",
+      "missingHome": "Revenir à l’accueil",
+      "footer": "matt0k"
+    },
+    "en": {
+      "skip": "Skip to content",
+      "home": "Home",
+      "projects": "Projects",
+      "about": "About",
+      "journey": "Journey",
+      "stack": "Stack",
+      "contact": "Contact",
+      "also": "Also",
+      "clock": "My time is {time}",
+      "available": "available",
+      "copy": "copy",
+      "copied": "copied",
+      "back": "Back",
+      "role": "Role",
+      "year": "Year",
+      "stackLabel": "Stack",
+      "links": "Links",
+      "stopped": "stopped",
+      "missingTitle": "Page not found",
+      "missingText": "This page does not exist, or no longer does.",
+      "missingHome": "Back to the homepage",
+      "footer": "matt0k"
+    }
+  },
+  "place": { "fr": "17 ans, Valais", "en": "17, Valais, Switzerland" },
+  "intro": {
+    "fr": "Salut, moi c’est Mathys. Je code depuis que j’ai 11 ans.",
+    "en": "Hey, I’m Mathys. I’ve been coding since I was 11."
+  },
+  "aside": {
+    "fr": "Mon mail est en haut si tu veux m’écrire.",
+    "en": "My email’s at the top if you want to reach out."
+  },
+  "about": {
+    "fr": [
+      "En ligne mon pseudo c’est matt0k, avec un zéro. J’habite en Valais, en Suisse.",
+      "J’ai appris à coder tout seul, j’ai commencé à 11 ans. En ce moment je passe surtout du temps sur Yume, une app pour piloter des agents de code."
+    ],
+    "en": [
+      "Online I go by matt0k, with a zero. I’m from Valais, Switzerland.",
+      "I taught myself to code, started when I was 11. Right now I mostly spend time on Yume, an app for driving coding agents."
+    ]
+  },
+  "portraitAlt": {
+    "fr": "Photo de Mathys",
+    "en": "Photo of Mathys"
+  },
+  "facts": [
+    { "label": { "fr": "Lieu", "en": "Location" }, "value": { "fr": "Valais, Suisse", "en": "Valais, Switzerland" } },
+    { "label": { "fr": "Langues", "en": "Languages" }, "value": { "fr": "Français, anglais, allemand, portugais", "en": "French, English, German, Portuguese" } },
+    { "label": { "fr": "Je code depuis", "en": "Coding since" }, "value": { "fr": "Mes 11 ans", "en": "Age 11" } },
+    { "label": { "fr": "Âge", "en": "Age" }, "value": { "fr": "17 ans", "en": "17" } }
+  ],
+  "skills": [
+    { "group": { "fr": "Langages", "en": "Languages" }, "items": ["JavaScript", "TypeScript", "Java", "C", "HTML", "CSS"] },
+    { "group": { "fr": "Outils de bureau", "en": "Desktop" }, "items": ["Node.js", "Electron", "Tauri"] },
+    { "group": { "fr": "Système et réseau", "en": "Systems and networking" }, "items": ["Linux", "Docker", "TCP/IP", "Git"] },
+    { "group": { "fr": "Agents", "en": "Agents" }, "items": ["Claude Code", "Codex", "OpenCode", "Gemini CLI"] }
+  ],
+  "journey": [
+    {
+      "when": { "fr": "2026", "en": "2026" },
+      "title": { "fr": "Yume", "en": "Yume" },
+      "role": { "fr": "App de bureau, open source", "en": "Desktop app, open source" },
+      "text": {
+        "fr": "Une fenêtre pour Claude Code, Codex, Gemini CLI et les autres agents, sur l’ordi ou sur un serveur.",
+        "en": "One window for Claude Code, Codex, Gemini CLI and the other agents, on your computer or a server."
+      }
+    },
+    {
+      "when": { "fr": "Depuis", "en": "After that" },
+      "title": { "fr": "Web, C et réseau", "en": "Web, C and networking" },
+      "role": { "fr": "Autodidacte · HTML, CSS, JS, C, réseau", "en": "Self-taught · HTML, CSS, JS, C, networking" },
+      "text": {
+        "fr": "J’ai d’abord appris HTML, CSS et JavaScript. Après je me suis mis au C, puis au réseau.",
+        "en": "I learned HTML, CSS and JavaScript first, then got into C and networking."
+      }
+    },
+    {
+      "when": { "fr": "À 11 ans", "en": "Age 11" },
+      "title": { "fr": "Un plugin Minecraft", "en": "A Minecraft plugin" },
+      "role": { "fr": "Minecraft · Bukkit · Java", "en": "Minecraft · Bukkit · Java" },
+      "text": {
+        "fr": "J’ai commencé par un petit plugin Java (Bukkit) pour Minecraft.",
+        "en": "I started with a small Java plugin (Bukkit) for Minecraft."
+      }
+    }
+  ],
+  "socials": [
+    { "label": "GitHub", "href": "https://github.com/LeVraiMattokDev" },
+    { "label": "X", "href": "https://x.com/matt0k_" }
+  ],
+  "also": [
+    {
+      "href": "https://github.com/LeVraiMattokDev/opendeck-claude-usage",
+      "fr": "Plugin OpenDeck pour voir l’usage de Claude Code",
+      "en": "OpenDeck plugin for Claude Code usage"
+    },
+    {
+      "href": "https://github.com/LeVraiMattokDev/opendeck-codex-usage",
+      "fr": "Plugin OpenDeck pour voir l’usage de Codex",
+      "en": "OpenDeck plugin for Codex usage"
+    },
+    {
+      "href": "https://github.com/LeVraiMattokDev/mirt-app",
+      "fr": "Mirt, un espace de travail plus ancien pour les agents de code",
+      "en": "Mirt, an earlier workspace for coding agents"
+    }
+  ],
+  "projects": [
+    {
+      "slug": "yume",
+      "year": "2026",
+      "stopped": false,
+      "title": "Yume",
+      "summary": {
+        "fr": "Une app de bureau pour piloter tes agents de code, au même endroit.",
+        "en": "A desktop app for driving your coding agents, in one place."
+      },
+      "role": { "fr": "Développeur", "en": "Developer" },
+      "stack": ["TypeScript", "Tauri", "Rust"],
+      "links": [
+        { "href": "https://github.com/LeVraiMattokDev/yume", "fr": "Voir le dépôt", "en": "View the repository" }
+      ],
+      "body": {
+        "fr": [
+          { "h": "L’idée", "p": "Yume (夢, « rêve ») réunit Claude Code, Codex, Gemini CLI, Cursor Agent, Antigravity et Mistral Vibe CLI dans une seule fenêtre. Ça tourne sur ton ordinateur, ou sur un serveur distant, avec les comptes que tu as déjà." },
+          { "h": "Ce que ça fait", "list": [
+            "Une liste de fils pour tous les agents, groupée par projet.",
+            "Tu restes aux commandes : approuver, diriger, mettre en file, revenir à un message.",
+            "Un fil peut avoir son propre worktree Git, ou comparer jusqu’à quatre agents sur la même tâche.",
+            "Depuis le téléphone, tu peux suivre les fils et répondre aux demandes."
+          ]},
+          { "p": "C’est open source, sous licence MIT." }
+        ],
+        "en": [
+          { "h": "The idea", "p": "Yume (夢, “dream”) brings Claude Code, Codex, Gemini CLI, Cursor Agent, Antigravity and Mistral Vibe CLI into one window. It runs on your computer, or on a remote server, with the accounts you already have." },
+          { "h": "What it does", "list": [
+            "One list of threads for every agent, grouped by project.",
+            "You stay in control: approve, steer, queue, or rewind to a message.",
+            "A thread can have its own Git worktree, or compare up to four agents on the same task.",
+            "From a phone, you can follow threads and answer requests."
+          ]},
+          { "p": "It is open source, under the MIT license." }
+        ]
+      }
+    },
+    {
+      "slug": "room",
+      "year": "2026",
+      "stopped": false,
+      "title": "Room",
+      "summary": {
+        "fr": "Une chambre en pixel art, à la place d’un Linktree.",
+        "en": "A pixel-art bedroom, instead of a Linktree."
+      },
+      "role": { "fr": "Développeur", "en": "Developer" },
+      "stack": ["TypeScript", "Next.js", "PostgreSQL"],
+      "links": [
+        { "href": "https://github.com/LeVraiMattokDev/room", "fr": "Voir le dépôt", "en": "View the repository" }
+      ],
+      "body": {
+        "fr": [
+          { "p": "Chaque objet de la pièce ouvre quelque chose : la platine joue de la musique, les cadres montrent des photos, l’ordinateur liste des projets, le téléphone donne les réseaux." },
+          { "p": "Il y a un éditeur par glisser-déposer, des comptes, et une interface en français et en anglais." }
+        ],
+        "en": [
+          { "p": "Each object in the room opens something: the turntable plays music, the frames show photos, the computer lists projects, the phone gives social links." },
+          { "p": "There is a drag-and-drop editor, accounts, and an interface in French and English." }
+        ]
+      }
+    },
+    {
+      "slug": "github-wrapped",
+      "year": "2026",
+      "stopped": false,
+      "title": "GitHub Wrapped",
+      "summary": {
+        "fr": "Ton année GitHub en slides, calculée sur ta machine.",
+        "en": "Your GitHub year as slides, computed on your machine."
+      },
+      "role": { "fr": "Développeur", "en": "Developer" },
+      "stack": ["JavaScript", "Node.js", "Vite"],
+      "links": [
+        { "href": "https://github.com/LeVraiMattokDev/github-wrapped", "fr": "Voir le dépôt", "en": "View the repository" }
+      ],
+      "body": {
+        "fr": [
+          { "p": "Un script lit tes stats GitHub, les écrit dans un fichier local, et une page les montre en slides plein écran. Le jeton et les données restent sur ta machine." },
+          { "p": "Les slides sont en français. Les dépôts privés peuvent apparaître, mais le bouton de partage n’envoie jamais leur nom." }
+        ],
+        "en": [
+          { "p": "A script reads your GitHub stats, writes them to a local file, and a page shows them as full-screen slides. The token and the data stay on your machine." },
+          { "p": "The slides are in French. Private repositories can appear, but the share button never includes their names." }
+        ]
+      }
+    },
+    {
+      "slug": "astramc",
+      "year": "2026",
+      "stopped": false,
+      "title": "AstraMC",
+      "summary": {
+        "fr": "Un monde voxel dans le navigateur : explorer, construire, survivre.",
+        "en": "A voxel world in the browser: explore, build, survive."
+      },
+      "role": { "fr": "Développeur", "en": "Developer" },
+      "stack": ["JavaScript", "Three.js"],
+      "links": [
+        { "href": "https://github.com/LeVraiMattokDev/AstraMC", "fr": "Voir le dépôt", "en": "View the repository" }
+      ],
+      "body": {
+        "fr": [
+          { "p": "AstraMC est un bac à sable 3D solo. Tu commences avec quelques provisions, tu ramasses des ressources, tu construis un abri, et tu suis les rivières dans un monde généré." },
+          { "p": "Il y a un mode survie et un mode créatif. Le terrain, la météo, la faune et les sons tournent dans le navigateur." }
+        ],
+        "en": [
+          { "p": "AstraMC is a single-player 3D sandbox. You start with a few provisions, gather resources, build a shelter, and follow the rivers into a generated world." },
+          { "p": "There is a survival mode and a creative mode. Terrain, weather, wildlife and sound all run in the browser." }
+        ]
+      }
+    },
+    {
+      "slug": "molette-ytmusic",
+      "year": "2026",
+      "stopped": false,
+      "title": "Molette YouTube Music",
+      "summary": {
+        "fr": "La molette de volume règle YouTube Music, pas le volume de Windows.",
+        "en": "The volume wheel controls YouTube Music, not the Windows volume."
+      },
+      "role": { "fr": "Développeur", "en": "Developer" },
+      "stack": ["C#"],
+      "links": [
+        { "href": "https://github.com/LeVraiMattokDev/molette-ytmusic", "fr": "Voir le dépôt", "en": "View the repository" }
+      ],
+      "body": {
+        "fr": [
+          { "p": "Quand YouTube Music Desktop App est ouvert, chaque cran de molette monte ou baisse le volume de l’app. Quand elle est fermée, la molette retrouve son comportement normal." },
+          { "p": "C’est un petit programme Windows, sans autre installation que le .NET Framework déjà présent." }
+        ],
+        "en": [
+          { "p": "When YouTube Music Desktop App is open, each notch of the wheel raises or lowers that app’s volume. When it is closed, the wheel goes back to its normal job." },
+          { "p": "It is a small Windows program, with nothing else to install beyond the .NET Framework already on the machine." }
+        ]
+      }
+    },
+    {
+      "slug": "kozmo",
+      "year": "2026",
+      "stopped": true,
+      "title": "Kozmo",
+      "summary": {
+        "fr": "Une app de bureau, une petite équipe de bots, chacun dans son propre ordinateur. C’est fini.",
+        "en": "A desktop app, a small team of bots, each in its own computer. That’s over."
+      },
+      "role": { "fr": "Développeur principal", "en": "Lead developer" },
+      "stack": ["TypeScript", "Electron", "Node.js", "Docker"],
+      "links": [
+        { "href": "https://kozmo.ch", "fr": "Voir le site", "en": "Visit the site" }
+      ],
+      "body": {
+        "fr": [
+          { "p": "Kozmo est arrêté. Je n’y touche plus. La page reste, pour que le projet ne disparaisse pas du site." },
+          { "h": "L’idée", "p": "Un agent écrit du code, lance des commandes, touche aux fichiers. Souvent directement sur ta machine. Kozmo filait à chaque bot son propre ordinateur : un conteneur, avec son disque, son terminal, ses fichiers." },
+          { "h": "Comment ça marchait", "list": [
+            "Tu montais un bot : une tête, un rôle, des instructions, un agent.",
+            "Il tournait dans son conteneur et gardait ses fichiers d’une fois sur l’autre.",
+            "Tu voyais chaque étape, et tu décidais dans la conversation : une fois, toujours, ou non.",
+            "Il avait une mémoire, des dossiers partagés, un terminal, et un journal."
+          ]},
+          { "h": "Où en est le projet", "p": "Arrêté. Quand on a lâché, c’était une bêta, et elle n’avait vu que Linux." }
+        ],
+        "en": [
+          { "p": "Kozmo is done. I don’t touch it anymore. The page stays, so the project does not disappear from the site." },
+          { "h": "The idea", "p": "An agent writes code, runs commands and edits files. Often straight on your machine. Kozmo gave every bot its own computer: a container, with its own disk, terminal and files." },
+          { "h": "How it worked", "list": [
+            "You set up a bot: a face, a role, instructions, an agent.",
+            "It ran in its own container and kept its files between sessions.",
+            "You saw every step, and you decided in the chat: once, always, or no.",
+            "It had a memory, shared folders, a terminal, and a log."
+          ]},
+          { "h": "Where it stands", "p": "Stopped. When we let go, it was a beta, and it had only ever seen Linux." }
+        ]
+      }
+    }
+  ]
+}
